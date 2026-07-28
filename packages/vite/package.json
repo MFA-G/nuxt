@@ -37,7 +37,7 @@
     "cssnano": "^7.1.9",
     "defu": "^6.1.7",
     "escape-string-regexp": "^5.0.0",
-    "exsolve": "^1.1.0",
+    "exsolve": "^1.1.1",
     "externality": "^1.0.2",
     "generic-names": "^4.0.0",
     "get-port-please": "^3.2.0",

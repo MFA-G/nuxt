@@ -58,7 +58,7 @@
     "ignore": "7.0.6",
     "mini-css-extract-plugin": "2.10.2",
     "ofetch": "1.5.1",
-    "oxc-transform": "0.141.0",
+    "oxc-transform": "0.142.0",
     "postcss": "8.5.23",
     "rollup-plugin-visualizer": "7.0.1",
     "sass-loader": "17.0.0",
@@ -72,7 +72,7 @@
     "vue-bundle-renderer": "2.3.1",
     "vue-loader": "17.4.2",
     "vue-router": "4.6.4",
-    "webpack": "5.109.0",
+    "webpack": "5.109.1",
     "webpack-dev-middleware": "8.1.0"
   },
   "dependencies": {
